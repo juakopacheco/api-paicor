@@ -1,0 +1,17 @@
+{
+  "name": "scraping-paicor",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^24.40.0"
+  },
+  "description": ""
+}
